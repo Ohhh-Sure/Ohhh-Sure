@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name]
+# Hi, I'm Osher
 Junior Data Engineer · B.Sc. Computer Science & Statistics/Data Science, HUJI (2026)
 
 **Stack:** Python · SQL · pandas · Airflow · dbt · Docker · FastAPI · GCP · GitHub Actions
